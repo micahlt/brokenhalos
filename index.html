@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Broken Halos</title>
+    <link rel="stylesheet" href="index.css" />
+    <link href="https://fonts.cdnfonts.com/css/oregon-ldo" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="site-section header">
+      <div class="header-container">
+        <img src="/assets/halos-transparent.png" alt="" />
+        <h1>The Broken Halos</h1>
+        <p>from our soul to yours.</p>
+      </div>
+    </div>
+    <div class="site-section last-album">
+      <div class="album-container">
+        <h2>Stream our latest album now</h2>
+        <img
+          class="album-cover"
+          src="/assets/ss-cover.png"
+          alt="Live at the Institute of Southern Storytelling"
+        />
+        <div class="album-platforms">
+          <a
+            href="https://open.spotify.com/album/0D2KQBhg3DGDbTNFODl194"
+            target="_blank"
+            ><img src="/assets/badges/spotify.png" alt="Listen on Spotify"
+          /></a>
+          <a
+            href="https://music.apple.com/us/album/live-at-the-institute-for-southern-storytelling/1820893125"
+            target="_blank"
+            ><img
+              src="/assets/badges/applemusic.png"
+              alt="Listen on Apple Music"
+          /></a>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <a href="#" class="important">Book Us</a> &bull;
+      <a
+        href="https://open.spotify.com/artist/39iN5xrh65S71k6zjV8Ose"
+        target="_blank"
+        >Spotify</a
+      ><a
+        href="https://music.apple.com/us/artist/the-broken-halos/1706663398"
+        target="_blank"
+        >Apple Music</a
+      ><a href="https://www.youtube.com/@thebrokenhalosmusic" target="_blank"
+        >YouTube</a
+      >
+    </footer>
+
+    <script>
+      // Intersection Observer for viewport-based animations
+      const observerOptions = {
+        threshold: 0.1, // Trigger when 10% of element is visible
+        rootMargin: "0px 0px -50px 0px", // Trigger slightly before element enters viewport
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("animate");
+            // Optional: Stop observing after animation triggers
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      // Wait for DOM to be loaded
+      document.addEventListener("DOMContentLoaded", () => {
+        // Observe all animatable elements
+        const animateElements = document.querySelectorAll(
+          ".header-container img, h1, .header-container p, .last-album h2, .album-cover, .album-platforms"
+        );
+
+        animateElements.forEach((el) => {
+          observer.observe(el);
+        });
+      });
+    </script>
+  </body>
+</html>

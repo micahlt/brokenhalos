@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+  font-family: "Oregon LDO", sans-serif;
+  background-color: black;
+}
+
+.site-section {
+  min-height: 100vh;
+  width: 100%;
+}
+
+.header {
+  background-image: url("/assets/thecity.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top center;
+}
+
+.header-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.header-container img {
+  max-width: 80vw;
+  margin-top: clamp(5rem, 12vw, 30rem);
+  opacity: 0;
+  transform: translateY(-4rem);
+  transition: opacity 1.5s ease-in-out, transform 1.5s ease-in-out;
+}
+
+.header-container img.animate {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.25s;
+}
+
+h1 {
+  color: white;
+  font-family: "Oregon LDO Black", sans-serif;
+  letter-spacing: 0.3ch;
+  text-transform: uppercase;
+  font-size: max(2rem, 4vw);
+  opacity: 0;
+  transform: translateY(-2rem);
+  transition: opacity 1.5s ease-in-out, transform 1.5s ease-in-out;
+  text-align: center;
+}
+
+h1.animate {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.5s;
+}
+
+.header-container p {
+  color: white;
+  font-family: "Oregon LDO", sans-serif;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  text-align: center;
+  max-width: 600px;
+  font-style: italic;
+  font-size: 1.4rem;
+  opacity: 0;
+  transform: translateY(2rem);
+  transition: opacity 1.5s ease-in-out, transform 1.5s ease-in-out;
+}
+
+.header-container p.animate {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.75s;
+}
+
+.last-album {
+  background-image: url("/assets/ss-bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.album-container {
+  text-align: center;
+}
+
+.last-album h2 {
+  color: white;
+  font-family: "Oregon LDO Black", sans-serif;
+  letter-spacing: 0.3ch;
+  text-transform: uppercase;
+  font-size: max(2rem, 3vw);
+  opacity: 0;
+  transform: translateY(-2rem);
+  transition: opacity 1.5s ease-in-out, transform 1.5s ease-in-out;
+  margin-bottom: 1.5rem;
+}
+
+.last-album h2.animate {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.5s;
+}
+
+.album-cover {
+  max-height: 500px;
+  max-width: 500px;
+  aspect-ratio: 1 / 1;
+  width: 50vw;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.8);
+  opacity: 0;
+  transform: translateY(2rem);
+  transition: opacity 1.5s ease-in-out, transform 1.5s ease-in-out;
+}
+
+.album-cover.animate {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.5s;
+}
+
+.album-platforms {
+  margin-top: 1.5rem;
+  opacity: 0;
+  transform: translateY(2rem);
+  transition: opacity 1.5s ease-in-out, transform 1.5s ease-in-out;
+}
+
+.album-platforms.animate {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.7s;
+}
+
+.album-platforms a > img {
+  height: 3rem;
+}
+
+.album-platforms a {
+  transition: filter 0.1s ease-in-out;
+}
+
+.album-platforms a:hover {
+  filter: brightness(0.7);
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding-top: 3rem;
+  padding-bottom: 1.5rem;
+  color: white;
+  font-family: "Oregon LDO", sans-serif;
+  font-size: 1rem;
+  opacity: 1;
+  display: flex;
+  column-gap: 1rem;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0));
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+footer a.important {
+  font-family: "Oregon LDO Black", sans-serif;
+}
+
+footer a:hover {
+  text-decoration: underline;
+  font-family: "Oregon LDO Black", sans-serif;
+}
+
+@media screen and (max-width: 600px) {
+  .header-container img {
+    max-width: 90vw;
+  }
+
+  .album-cover {
+    width: 80vw;
+    max-height: 400px;
+  }
+
+  footer {
+    font-size: 0.8rem;
+    padding-top: 2rem;
+    padding-bottom: 1rem;
+  }
+}
