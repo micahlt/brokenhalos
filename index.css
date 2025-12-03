@@ -256,6 +256,23 @@ h1.animate {
   z-index: 10;
 }
 
+.embed-container {
+  position: relative;
+  max-width: clamp(1vw, 90vw, 1000px);
+  aspect-ratio: 21 / 9;
+  margin: auto;
+  margin-bottom: 4rem;
+}
+.embed-container iframe,
+.embed-container object,
+.embed-container embed {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
 footer {
   position: fixed;
   bottom: 0;
