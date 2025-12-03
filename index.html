@@ -59,7 +59,32 @@
         </div>
       </div>
     </div>
+    <div class="site-section about-us">
+      <div class="about-container">
+        <h2>About the Halos</h2>
+        <p>
+          The Broken Halos is an indie folk-rock band from Mississippi. They are
+          known for their blend of genres and artistic approach to storytelling
+          through media. Initially a solo project from singer-songwriter Nate
+          Brock, the band is driven by its narrative lyricism and often
+          experimental production.
+        </p>
+      </div>
+      <div class="about-photos">
+        <img class="photo-stack-item" src="/assets/photos/nate.jpg" />
+        <img class="photo-stack-item" src="/assets/photos/micah.jpg" />
+        <img class="photo-stack-item" src="/assets/photos/jt.jpg" />
+        <img class="photo-stack-item" src="/assets/photos/miana.jpg" />
+      </div>
+    </div>
     <footer>
+      <a
+        href="https://elasticstage.com/thebrokenhalos"
+        target="_blank"
+        class="important"
+        >Store</a
+      >
+      &bull;
       <a
         href="https://forms.gle/bBqXnwxRyVGMr71d9"
         target="_blank"
@@ -75,6 +100,8 @@
         href="https://music.apple.com/us/artist/the-broken-halos/1706663398"
         target="_blank"
         ><i class="si si-applemusic"></i></a
+      ><a href="https://instagram.com/@thebrokenhalos.band" target="_blank"
+        ><i class="si si-instagram"></i></a
       ><a href="https://www.youtube.com/@thebrokenhalosband" target="_blank"
         ><i class="si si-youtube"></i
       ></a>
@@ -91,17 +118,15 @@
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add("animate");
-            // Optional: Stop observing after animation triggers
             observer.unobserve(entry.target);
           }
         });
       }, observerOptions);
 
-      // Wait for DOM to be loaded
       document.addEventListener("DOMContentLoaded", () => {
         // Observe all animatable elements
         const animateElements = document.querySelectorAll(
-          ".header-container img, h1, .header-container p, .last-album h2, .album-cover, .album-platforms"
+          ".header-container img, h1, .header-container p, .last-album h2, .album-cover, .album-platforms, .about-container h2, .about-container p"
         );
 
         animateElements.forEach((el) => {

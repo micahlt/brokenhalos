@@ -31,6 +31,7 @@ body {
 
 .header-container img {
   max-width: 80vw;
+  max-height: 350px;
   margin-top: clamp(5rem, 12vw, 30rem);
   opacity: 0;
   transform: translateY(-4rem);
@@ -156,6 +157,105 @@ h1.animate {
   filter: brightness(0.7);
 }
 
+.about-container {
+  text-align: center;
+  color: white;
+}
+
+.about-container h2 {
+  color: white;
+  font-family: "Oregon LDO Black", sans-serif;
+  letter-spacing: 0.3ch;
+  text-transform: uppercase;
+  font-size: max(2rem, 3vw);
+  opacity: 0;
+  transform: translateY(2rem);
+  transition: opacity 1.5s ease-in-out, transform 1.5s ease-in-out;
+  margin-bottom: 1.5rem;
+}
+
+.about-container h2.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.about-container p {
+  max-width: 400px;
+  margin: auto;
+  text-align: justify;
+  transform: translateY(2rem);
+  transition: opacity 1.5s ease-in-out, transform 1.5s ease-in-out;
+  opacity: 0;
+}
+
+.about-container p.animate {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.5s;
+}
+
+.about-photos {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  height: 650px;
+  margin: 2rem auto;
+  padding-bottom: 20rem;
+}
+
+.photo-stack-item {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  background-color: #333;
+  border: 10px solid white;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+  object-fit: cover;
+}
+
+.photo-stack-item:nth-child(1) {
+  top: 0;
+  left: 5%;
+  z-index: 1;
+  transform: rotate(-5deg);
+  background-color: #444;
+}
+
+.photo-stack-item:nth-child(2) {
+  top: 200px;
+  right: 5%;
+  z-index: 2;
+  transform: rotate(3deg);
+  background-color: #555;
+}
+
+.photo-stack-item:nth-child(3) {
+  top: 400px;
+  left: 10%;
+  z-index: 3;
+  transform: rotate(-3deg);
+  background-color: #666;
+}
+
+.photo-stack-item:nth-child(4) {
+  top: 600px;
+  right: 5%;
+  z-index: 2;
+  transform: rotate(3deg);
+  background-color: #555;
+}
+
+.photo-stack-item:nth-child(odd):hover {
+  transform: scale(1.1);
+  z-index: 10;
+}
+
+.photo-stack-item:nth-child(even):hover {
+  transform: scale(1.1);
+  z-index: 10;
+}
+
 footer {
   position: fixed;
   bottom: 0;
@@ -171,6 +271,7 @@ footer {
   column-gap: 1rem;
   align-items: center;
   justify-content: center;
+  z-index: 99;
   background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0));
 }
 
