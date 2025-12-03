@@ -180,7 +180,7 @@ h1.animate {
 }
 
 .about-container p {
-  max-width: 400px;
+  max-width: clamp(200px, 90vw, 400px);
   margin: auto;
   text-align: justify;
   transform: translateY(2rem);
