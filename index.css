@@ -185,7 +185,7 @@ footer a.important {
   font-family: "Oregon LDO Black", sans-serif;
 }
 
-footer a:hover {
+footer a.important:hover {
   text-decoration: underline;
   font-family: "Oregon LDO Black", sans-serif;
 }
