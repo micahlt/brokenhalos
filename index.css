@@ -334,6 +334,10 @@ footer a.important:hover {
 }
 
 @media screen and (max-width: 600px) {
+  .header-container {
+    padding-top: 10vh;
+  }
+
   .header-container img {
     max-width: 90vw;
   }
