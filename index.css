@@ -15,7 +15,7 @@ body {
 }
 
 .header {
-  background-image: url("/assets/thecity.png");
+  background-image: url("/assets/covers/runawayman-notext.png");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: top center;
@@ -35,7 +35,10 @@ body {
   margin-top: clamp(5rem, 12vw, 30rem);
   opacity: 0;
   transform: translateY(-4rem);
-  transition: opacity 1.5s ease-in-out, transform 1.5s ease-in-out;
+  transition:
+    opacity 1.5s ease-in-out,
+    transform 1.5s ease-in-out;
+  filter: hue-rotate(-41deg) brightness(0.1);
 }
 
 .header-container img.animate {
@@ -45,14 +48,16 @@ body {
 }
 
 h1 {
-  color: white;
+  color: black;
   font-family: "Oregon LDO Black", sans-serif;
   letter-spacing: 0.3ch;
   text-transform: uppercase;
-  font-size: max(2rem, 4vw);
+  font-size: max(1.5rem, 2.5vw);
   opacity: 0;
   transform: translateY(-2rem);
-  transition: opacity 1.5s ease-in-out, transform 1.5s ease-in-out;
+  transition:
+    opacity 1.5s ease-in-out,
+    transform 1.5s ease-in-out;
   text-align: center;
 }
 
@@ -63,7 +68,7 @@ h1.animate {
 }
 
 .header-container p {
-  color: white;
+  color: black;
   font-family: "Oregon LDO", sans-serif;
   font-size: 1.2rem;
   margin-top: 1rem;
@@ -73,7 +78,9 @@ h1.animate {
   font-size: 1.4rem;
   opacity: 0;
   transform: translateY(2rem);
-  transition: opacity 1.5s ease-in-out, transform 1.5s ease-in-out;
+  transition:
+    opacity 1.5s ease-in-out,
+    transform 1.5s ease-in-out;
 }
 
 .header-container p.animate {
@@ -83,7 +90,7 @@ h1.animate {
 }
 
 .last-album {
-  background-image: url("/assets/ss-bg.png");
+  background-image: url("/assets/photos/liveataven-bg.webp");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: top center;
@@ -105,7 +112,9 @@ h1.animate {
   font-size: max(2rem, 3vw);
   opacity: 0;
   transform: translateY(-2rem);
-  transition: opacity 1.5s ease-in-out, transform 1.5s ease-in-out;
+  transition:
+    opacity 1.5s ease-in-out,
+    transform 1.5s ease-in-out;
   margin-bottom: 1.5rem;
 }
 
@@ -123,7 +132,9 @@ h1.animate {
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.8);
   opacity: 0;
   transform: translateY(2rem);
-  transition: opacity 1.5s ease-in-out, transform 1.5s ease-in-out;
+  transition:
+    opacity 1.5s ease-in-out,
+    transform 1.5s ease-in-out;
 }
 
 .album-cover.animate {
@@ -136,7 +147,9 @@ h1.animate {
   margin-top: 1.5rem;
   opacity: 0;
   transform: translateY(2rem);
-  transition: opacity 1.5s ease-in-out, transform 1.5s ease-in-out;
+  transition:
+    opacity 1.5s ease-in-out,
+    transform 1.5s ease-in-out;
 }
 
 .album-platforms.animate {
@@ -170,7 +183,9 @@ h1.animate {
   font-size: max(2rem, 3vw);
   opacity: 0;
   transform: translateY(2rem);
-  transition: opacity 1.5s ease-in-out, transform 1.5s ease-in-out;
+  transition:
+    opacity 1.5s ease-in-out,
+    transform 1.5s ease-in-out;
   margin-bottom: 1.5rem;
 }
 
@@ -180,12 +195,21 @@ h1.animate {
 }
 
 .about-container p {
-  max-width: clamp(200px, 90vw, 400px);
+  max-width: clamp(200px, 80vw, 500px);
   margin: auto;
   text-align: justify;
   transform: translateY(2rem);
-  transition: opacity 1.5s ease-in-out, transform 1.5s ease-in-out;
+  transition:
+    opacity 1.5s ease-in-out,
+    transform 1.5s ease-in-out;
   opacity: 0;
+  font-weight: 600;
+  letter-spacing: 0.04ch;
+  font-size: 1.2rem;
+}
+
+.about-container p a {
+  color: white;
 }
 
 .about-container p.animate {
