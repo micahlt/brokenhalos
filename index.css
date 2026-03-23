@@ -283,7 +283,7 @@ h1.animate {
 .embed-container {
   position: relative;
   max-width: clamp(1vw, 90vw, 1000px);
-  aspect-ratio: 21 / 9;
+  aspect-ratio: 16 / 9;
   margin: auto;
   margin-bottom: 4rem;
 }
